@@ -21,20 +21,30 @@ def index():
     """Dashboard principal de administración"""
     return render_template('pandel_admin.html')
 
+
+
+
+#######################################
+#######################################
+#######################################
+#######################################
+#######################################
+#######################################
+
 @admin_bp.route('/stats')
 def stats():
-    """Estadísticas y analytics del negocio"""
-    # TODO: Implementar página de estadísticas
+    """NO ESTA TODAVIA"""
+    
     return "Estadísticas del negocio (por implementar)"
 
 @admin_bp.route('/reports')
 def reports():
     """Generación de reportes administrativos"""
-    # TODO: Implementar generación de reportes
+    
     return "Reportes administrativos (por implementar)"
 
 @admin_bp.route('/settings')
 def settings():
     """Configuraciones del sistema"""
-    # TODO: Implementar página de configuraciones
+    
     return "Configuraciones del sistema (por implementar)"
